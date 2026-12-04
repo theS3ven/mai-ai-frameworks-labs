@@ -1,0 +1,82 @@
+[
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "clf",
+    "variant": "baseline",
+    "params": "C=1, lbfgs (raw)",
+    "accuracy": 0.5757575757575758,
+    "f1_macro": 0.3582429966568663,
+    "f1_weighted": 0.5515448907121776
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "clf",
+    "variant": "improved",
+    "params": "StandardScaler + {'lr__C': 1.0, 'lr__class_weight': None}",
+    "accuracy": 0.6026936026936027,
+    "f1_macro": 0.552952897664247,
+    "f1_weighted": 0.5910113899921544
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "reg",
+    "variant": "baseline",
+    "params": "OLS (raw)",
+    "r2": 0.8026687090267424,
+    "rmse": 0.002895484412976649,
+    "mae": 0.002022356804906344
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "reg",
+    "variant": "improved",
+    "params": "StandardScaler + {'ridge__alpha': np.float64(0.31622776601683794)}",
+    "r2": 0.8139790327495067,
+    "rmse": 0.00281128064072071,
+    "mae": 0.001958035614481967
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "clf",
+    "variant": "own",
+    "params": "softmax GD lr=0.1, 1000 iter (raw)",
+    "accuracy": 0.45791245791245794,
+    "f1_macro": 0.1540033516993598,
+    "f1_weighted": 0.40011068410089423
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "reg",
+    "variant": "own",
+    "params": "GD lr=1e-7, 3000 iter (raw)",
+    "r2": -8.099687989982725,
+    "rmse": 0.019662398944146,
+    "mae": 0.018363937283174262
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "clf",
+    "variant": "own_improved",
+    "params": "StandardScaler + {'lr': 0.1, 'n_iter': 300, 'l2': 0.0, 'class_weight': None}",
+    "accuracy": 0.6026936026936027,
+    "f1_macro": 0.5104632787861225,
+    "f1_weighted": 0.5809985404156585
+  },
+  {
+    "lab": 2,
+    "algo": "LogReg/Linear",
+    "task": "reg",
+    "variant": "own_improved",
+    "params": "StandardScaler + {'lr': 0.1, 'n_iter': 2000, 'l2': 0.0}",
+    "r2": 0.8139171334151116,
+    "rmse": 0.002811748335113574,
+    "mae": 0.001957938085392126
+  }
+]

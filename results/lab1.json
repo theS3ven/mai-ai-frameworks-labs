@@ -1,0 +1,82 @@
+[
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "clf",
+    "variant": "baseline",
+    "params": "k=5, weights=uniform, p=2 (raw)",
+    "accuracy": 0.5420875420875421,
+    "f1_macro": 0.518313973415842,
+    "f1_weighted": 0.5348265400995206
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "clf",
+    "variant": "improved",
+    "params": "StandardScaler + {'knn__metric': 'euclidean', 'knn__n_neighbors': 7, 'knn__weights': 'distance'}",
+    "accuracy": 0.5892255892255892,
+    "f1_macro": 0.5731064829349058,
+    "f1_weighted": 0.582076979599588
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "reg",
+    "variant": "baseline",
+    "params": "k=5, weights=uniform, p=2 (raw)",
+    "r2": -0.03148123211926657,
+    "rmse": 0.006619937938776541,
+    "mae": 0.0044048795180722895
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "reg",
+    "variant": "improved",
+    "params": "StandardScaler + {'knn__metric': 'manhattan', 'knn__n_neighbors': 7, 'knn__weights': 'distance'}",
+    "r2": 0.6911340785951521,
+    "rmse": 0.0036224987929659473,
+    "mae": 0.0023335067570992986
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "clf",
+    "variant": "own",
+    "params": "k=5, uniform, euclidean (raw)",
+    "accuracy": 0.5420875420875421,
+    "f1_macro": 0.5185596528531747,
+    "f1_weighted": 0.5348401431433174
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "reg",
+    "variant": "own",
+    "params": "k=5, uniform, euclidean (raw)",
+    "r2": -0.03148123211926657,
+    "rmse": 0.006619937938776541,
+    "mae": 0.0044048795180722895
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "clf",
+    "variant": "own_improved",
+    "params": "StandardScaler + {'knn__metric': 'euclidean', 'knn__n_neighbors': 7, 'knn__weights': 'distance'}",
+    "accuracy": 0.5892255892255892,
+    "f1_macro": 0.5731064829349058,
+    "f1_weighted": 0.582076979599588
+  },
+  {
+    "lab": 1,
+    "algo": "KNN",
+    "task": "reg",
+    "variant": "own_improved",
+    "params": "StandardScaler + {'knn__metric': 'manhattan', 'knn__n_neighbors': 7, 'knn__weights': 'distance'}",
+    "r2": 0.6911340785927742,
+    "rmse": 0.0036224987929798927,
+    "mae": 0.0023335067571091015
+  }
+]
