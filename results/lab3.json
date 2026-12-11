@@ -5,19 +5,19 @@
     "task": "clf",
     "variant": "baseline",
     "params": "max_depth=None (raw)",
-    "accuracy": 0.5117845117845118,
-    "f1_macro": 0.402344040323405,
-    "f1_weighted": 0.5100926541779685
+    "accuracy": 0.49924050632911393,
+    "f1_macro": 0.4537962964686485,
+    "f1_weighted": 0.4982248965798513
   },
   {
     "lab": 3,
     "algo": "DecisionTree",
     "task": "clf",
     "variant": "improved",
-    "params": "{'max_depth': 7, 'min_samples_leaf': 5}",
-    "accuracy": 0.5555555555555556,
-    "f1_macro": 0.4013885810480728,
-    "f1_weighted": 0.5455399956743234
+    "params": "{'max_depth': None, 'min_samples_leaf': 10}",
+    "accuracy": 0.509873417721519,
+    "f1_macro": 0.4576331302954797,
+    "f1_weighted": 0.5028573757989674
   },
   {
     "lab": 3,
@@ -45,9 +45,9 @@
     "task": "clf",
     "variant": "own",
     "params": "CART max_depth=None (raw)",
-    "accuracy": 0.5084175084175084,
-    "f1_macro": 0.41554257051275867,
-    "f1_weighted": 0.5093426315158995
+    "accuracy": 0.4891139240506329,
+    "f1_macro": 0.4472837967997873,
+    "f1_weighted": 0.4895028463410801
   },
   {
     "lab": 3,
@@ -64,10 +64,10 @@
     "algo": "DecisionTree",
     "task": "clf",
     "variant": "own_improved",
-    "params": "{'max_depth': 7, 'min_samples_leaf': 5}",
-    "accuracy": 0.5589225589225589,
-    "f1_macro": 0.4099212764228734,
-    "f1_weighted": 0.5480236305343538
+    "params": "{'max_depth': None, 'min_samples_leaf': 10}",
+    "accuracy": 0.5124050632911392,
+    "f1_macro": 0.45879319234473437,
+    "f1_weighted": 0.5046134410344248
   },
   {
     "lab": 3,

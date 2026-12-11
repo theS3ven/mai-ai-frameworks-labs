@@ -5,19 +5,19 @@
     "task": "clf",
     "variant": "baseline",
     "params": "100 деревьев, defaults",
-    "accuracy": 0.6195286195286195,
-    "f1_macro": 0.4634333785435555,
-    "f1_weighted": 0.6105171005385421
+    "accuracy": 0.669873417721519,
+    "f1_macro": 0.6195722112094726,
+    "f1_weighted": 0.6570004043535362
   },
   {
     "lab": 4,
     "algo": "RandomForest",
     "task": "clf",
     "variant": "improved",
-    "params": "{'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 200}",
-    "accuracy": 0.6397306397306397,
-    "f1_macro": 0.5745582648403798,
-    "f1_weighted": 0.6302000273162472
+    "params": "{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}",
+    "accuracy": 0.6754430379746835,
+    "f1_macro": 0.6263551634114443,
+    "f1_weighted": 0.662494634502403
   },
   {
     "lab": 4,
@@ -27,7 +27,7 @@
     "params": "100 деревьев, defaults",
     "r2": 0.8293255640363614,
     "rmse": 0.0026928210338754274,
-    "mae": 0.0018819216867469858
+    "mae": 0.001881921686746986
   },
   {
     "lab": 4,
@@ -45,9 +45,9 @@
     "task": "clf",
     "variant": "own",
     "params": "30 деревьев, sqrt (raw)",
-    "accuracy": 0.5892255892255892,
-    "f1_macro": 0.47392754764571404,
-    "f1_weighted": 0.5793922096163525
+    "accuracy": 0.6506329113924051,
+    "f1_macro": 0.602944897452868,
+    "f1_weighted": 0.6387963272530875
   },
   {
     "lab": 4,
@@ -64,10 +64,10 @@
     "algo": "RandomForest",
     "task": "clf",
     "variant": "own_improved",
-    "params": "{'n_estimators': 60, 'max_depth': 15, 'min_samples_leaf': 1, 'max_features': 'sqrt'}",
-    "accuracy": 0.632996632996633,
-    "f1_macro": 0.5900049820291093,
-    "f1_weighted": 0.623033828509208
+    "params": "{'n_estimators': 60, 'max_depth': None, 'min_samples_leaf': 1, 'max_features': 'sqrt'}",
+    "accuracy": 0.6582278481012658,
+    "f1_macro": 0.6091224700274782,
+    "f1_weighted": 0.6452268452087957
   },
   {
     "lab": 4,

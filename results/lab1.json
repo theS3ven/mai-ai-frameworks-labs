@@ -5,19 +5,19 @@
     "task": "clf",
     "variant": "baseline",
     "params": "k=5, weights=uniform, p=2 (raw)",
-    "accuracy": 0.5420875420875421,
-    "f1_macro": 0.518313973415842,
-    "f1_weighted": 0.5348265400995206
+    "accuracy": 0.6172151898734177,
+    "f1_macro": 0.579854333241961,
+    "f1_weighted": 0.6136513975079688
   },
   {
     "lab": 1,
     "algo": "KNN",
     "task": "clf",
     "variant": "improved",
-    "params": "StandardScaler + {'knn__metric': 'euclidean', 'knn__n_neighbors': 7, 'knn__weights': 'distance'}",
-    "accuracy": 0.5892255892255892,
-    "f1_macro": 0.5731064829349058,
-    "f1_weighted": 0.582076979599588
+    "params": "StandardScaler + {'knn__metric': 'manhattan', 'knn__n_neighbors': 3, 'knn__weights': 'distance'}",
+    "accuracy": 0.6658227848101266,
+    "f1_macro": 0.634901875748483,
+    "f1_weighted": 0.6614955211132508
   },
   {
     "lab": 1,
@@ -45,9 +45,9 @@
     "task": "clf",
     "variant": "own",
     "params": "k=5, uniform, euclidean (raw)",
-    "accuracy": 0.5420875420875421,
-    "f1_macro": 0.5185596528531747,
-    "f1_weighted": 0.5348401431433174
+    "accuracy": 0.6172151898734177,
+    "f1_macro": 0.579854333241961,
+    "f1_weighted": 0.6136513975079688
   },
   {
     "lab": 1,
@@ -64,10 +64,10 @@
     "algo": "KNN",
     "task": "clf",
     "variant": "own_improved",
-    "params": "StandardScaler + {'knn__metric': 'euclidean', 'knn__n_neighbors': 7, 'knn__weights': 'distance'}",
-    "accuracy": 0.5892255892255892,
-    "f1_macro": 0.5731064829349058,
-    "f1_weighted": 0.582076979599588
+    "params": "StandardScaler + {'knn__metric': 'manhattan', 'knn__n_neighbors': 3, 'knn__weights': 'distance'}",
+    "accuracy": 0.6658227848101266,
+    "f1_macro": 0.634901875748483,
+    "f1_weighted": 0.6614955211132508
   },
   {
     "lab": 1,

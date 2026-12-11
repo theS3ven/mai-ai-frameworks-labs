@@ -3,7 +3,7 @@
 Общие утилиты для лабораторных работ 1-5.
 
 Содержит:
-  * загрузку выбранных датасетов (Yeast — классификация, Elevators — регрессия);
+  * загрузку выбранных датасетов (Gesture Phase — классификация, Elevators — регрессия);
   * фиксацию разбиения train/test (одинакового во всех лабораторных);
   * функции расчёта метрик качества;
   * сохранение результатов каждого алгоритма в results/*.json
@@ -27,21 +27,22 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT, "data")
 RESULTS_DIR = os.path.join(ROOT, "results")
 
-# Признаки Yeast (UCI id 110): числовые показатели аминокислотной последовательности
-YEAST_FEATURES = ["mcg", "gvh", "alm", "mit", "erl", "pox", "vac", "nuc"]
+# Признаки Gesture Phase (UCI id 302): 32 числовые характеристики движения —
+# скорости и ускорения кистей и запястий в данных motion capture
+GESTURE_FEATURES = [f"v{i}" for i in range(1, 33)]
 
 
-def load_yeast():
-    """Загружает датасет Yeast (классификация локализации белка).
+def load_gesture():
+    """Загружает датасет Gesture Phase Segmentation (классификация фаз жестов).
 
-    Возвращает (X, y): 1484 объекта, 8 числовых признаков,
-    10 классов внутриклеточной локализации (CYT, NUC, MIT, ...).
+    Возвращает (X, y): 9873 кадра × 32 признака движения рук, 5 классов
+    фаз жеста: R (покой), P (подготовка), S (штрих), H (удержание), D (отведение).
     """
-    path = os.path.join(DATA_DIR, "yeast.data")
-    df = pd.read_csv(path, header=None, sep=r"\s+", engine="python")
-    df.columns = ["name"] + YEAST_FEATURES + ["label"]
-    X = df[YEAST_FEATURES].copy()
-    y = df["label"].copy()
+    path = os.path.join(DATA_DIR, "gesture_phase.csv")
+    df = pd.read_csv(path)
+    df.columns = GESTURE_FEATURES + ["Phase"]
+    X = df[GESTURE_FEATURES].copy()
+    y = df["Phase"].copy()
     return X, y
 
 

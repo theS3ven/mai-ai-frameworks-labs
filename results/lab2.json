@@ -5,19 +5,19 @@
     "task": "clf",
     "variant": "baseline",
     "params": "C=1, lbfgs (raw)",
-    "accuracy": 0.5757575757575758,
-    "f1_macro": 0.3582429966568663,
-    "f1_weighted": 0.5515448907121776
+    "accuracy": 0.43949367088607594,
+    "f1_macro": 0.2222350198820787,
+    "f1_weighted": 0.3195882995138393
   },
   {
     "lab": 2,
     "algo": "LogReg/Linear",
     "task": "clf",
     "variant": "improved",
-    "params": "StandardScaler + {'lr__C': 1.0, 'lr__class_weight': None}",
-    "accuracy": 0.6026936026936027,
-    "f1_macro": 0.552952897664247,
-    "f1_weighted": 0.5910113899921544
+    "params": "StandardScaler + {'lr__C': 0.01, 'lr__class_weight': 'balanced'}",
+    "accuracy": 0.4587341772151899,
+    "f1_macro": 0.4252901320456292,
+    "f1_weighted": 0.44699461612474584
   },
   {
     "lab": 2,
@@ -45,9 +45,9 @@
     "task": "clf",
     "variant": "own",
     "params": "softmax GD lr=0.1, 1000 iter (raw)",
-    "accuracy": 0.45791245791245794,
-    "f1_macro": 0.1540033516993598,
-    "f1_weighted": 0.40011068410089423
+    "accuracy": 0.29873417721518986,
+    "f1_macro": 0.09200779727095516,
+    "f1_weighted": 0.1374293680756039
   },
   {
     "lab": 2,
@@ -64,10 +64,10 @@
     "algo": "LogReg/Linear",
     "task": "clf",
     "variant": "own_improved",
-    "params": "StandardScaler + {'lr': 0.1, 'n_iter': 300, 'l2': 0.0, 'class_weight': None}",
-    "accuracy": 0.6026936026936027,
-    "f1_macro": 0.5104632787861225,
-    "f1_weighted": 0.5809985404156585
+    "params": "StandardScaler + {'lr': 0.05, 'n_iter': 1000, 'l2': 0.0, 'class_weight': 'balanced'}",
+    "accuracy": 0.4582278481012658,
+    "f1_macro": 0.4246859699476092,
+    "f1_weighted": 0.44539261021906035
   },
   {
     "lab": 2,
